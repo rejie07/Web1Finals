@@ -1,0 +1,315 @@
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap');
+
+/* RESET */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Poppins", sans-serif;
+    background: #f1f5f9; /* soft gray */
+    color: #1e293b;
+}
+
+/* HEADER */
+header{
+    background: #334155; /* professional dark blue-gray */
+    padding: 15px 50px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* NAV */
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    color: #f8fafc;
+    font-size: 26px;
+    font-weight: 700;
+}
+
+/* NAV LINKS */
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul li a{
+    color: #e2e8f0;
+    text-decoration: none;
+    font-size: 16px;
+    position: relative;
+    transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+nav ul li a::after{
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: #3b82f6; /* blue accent */
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover::after{
+    width: 100%;
+}
+
+nav ul li a:hover{
+    color: #60a5fa;
+}
+
+/* HERO */
+.hero{
+    background: linear-gradient(rgba(30,41,59,0.6), rgba(30,41,59,0.6)),
+                url("download (2).png") center/cover no-repeat;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #f8fafc;
+}
+
+.hero h1{
+    font-size: 80px;
+}
+
+/* BUTTON */
+.btn{
+    display: inline-block;
+    background: #3b82f6;
+    color: white;
+    padding: 12px 25px;
+    margin-top: 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    background: #2563eb;
+    transform: scale(1.05);
+}
+
+/* BIOGRAPHY */
+.content{
+    padding: 80px 40px;
+    text-align: center;
+}
+
+.Biography h1{
+    color: #334155;
+    margin-bottom: 40px;
+}
+
+/* CARDS */
+.box{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.box1, .box2, .box3{
+    background: #ffffff;
+    padding: 25px;
+    width: 300px;
+    border-radius: 15px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.box1:hover, .box2:hover, .box3:hover{
+    transform: translateY(-10px);
+}
+
+.box h2{
+    margin-bottom: 15px;
+}
+
+/* WORKS */
+.works{
+    padding: 80px 40px;
+    text-align: center;
+    background: #e2e8f0;
+}
+
+.works-text{
+    color: #334155;
+    margin-bottom: 30px;
+}
+
+/* GALLERY */
+.gallery{
+    display: flex;
+    justify-content: center;
+}
+
+.albums{
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+/* MASTERPIECES */
+.lover, .reputation, .showboy{
+    width: 280px;
+    height: 380px;
+    border-radius: 15px;
+    overflow: hidden;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    transition: 0.4s ease;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* IMAGES */
+.lover{
+    background-image: url("bbe94d2ab40bf334a2858190281969ae.jpg");
+}
+
+.reputation{
+    background-image: url("5ea7c26f3d5855f99a7770cbd7bd5cd5.jpg");
+}
+
+.showboy{
+    background-image: url("5ea47446a0eee8a24b8a3151f3940314.jpg");
+}
+
+/* OVERLAY */
+.lover::before,
+.reputation::before,
+.showboy::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
+}
+
+/* TEXT */
+.lover::after{ content: "Album 1"; }
+.reputation::after{ content: "Album 2"; }
+.showboy::after{ content: "Album 3"; }
+
+.lover::after,
+.reputation::after,
+.showboy::after{
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* HOVER */
+.lover:hover,
+.reputation:hover,
+.showboy:hover{
+    transform: scale(1.05);
+}
+
+/* ABOUT */
+.about{
+    background: #cbd5f5;
+    padding: 80px 40px;
+}
+
+.about-container{
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.about-text{
+    max-width: 500px;
+}
+
+.about-text h2{
+    color: #1e293b;
+}
+
+.about-text p{
+    color: #334155;
+    margin: 15px 0;
+}
+
+.about-text button{
+    background: #3b82f6;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 20px;
+    border: none;
+}
+
+.about-image img{
+    width: 300px;
+    border-radius: 10px;
+}
+
+/* CONTACT */
+.contact{
+    background: linear-gradient(rgba(30,41,59,0.6), rgba(30,41,59,0.6)),
+                url("vangoghmuseum.jpg") center/cover no-repeat;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.contact-content{
+    max-width: 600px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.85);
+}
+
+/* FORM */
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, textarea{
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+}
+
+/* BUTTON */
+button{
+    background: #3b82f6;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover{
+    background: #2563eb;
+}
+
+/* FOOTER */
+footer p{
+    background: #334155;
+    color: #e2e8f0;
+    text-align: center;
+    padding: 15px;
+}
